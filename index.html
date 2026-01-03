@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" class="overflow-x-hidden">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>EduPro | Professional Learning Institute</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans overflow-x-hidden w-full">
+
+    <nav class="fixed top-0 left-0 w-full bg-white/95 glass-nav shadow-sm z-50 border-b border-gray-100">
+        <div class="container mx-auto px-4 sm:px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2 shrink-0">
+                <i class="fa-solid fa-graduation-cap text-2xl text-blue-600"></i>
+                <span class="text-xl sm:text-2xl font-bold tracking-tight text-gray-900">EduPro<span class="text-blue-600">.</span></span>
+            </div>
+            
+            <div class="hidden md:flex space-x-6 lg:space-x-10 font-medium text-xs uppercase tracking-wide items-center">
+                <a href="#home" class="hover:text-blue-600 transition">Home</a>
+                <a href="#about" class="hover:text-blue-600 transition">About</a>
+                <a href="#courses" class="hover:text-blue-600 transition">Courses</a>
+                <a href="#certificates" class="hover:text-blue-600 transition">Certificates</a>
+                <a href="#faq" class="hover:text-blue-600 transition">Support</a>
+                <a href="#contact" class="px-5 py-2.5 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition shadow-sm">Contact Us</a>
+            </div>
+
+            <button id="mobile-btn" class="md:hidden p-2 text-gray-600 focus:outline-none" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 flex flex-col w-full shadow-xl">
+            <a href="#home" class="mobile-link px-6 py-4 border-b border-gray-50 hover:bg-gray-50 transition">Home</a>
+            <a href="#about" class="mobile-link px-6 py-4 border-b border-gray-50 hover:bg-gray-50 transition">About</a>
+            <a href="#courses" class="mobile-link px-6 py-4 border-b border-gray-50 hover:bg-gray-50 transition">Courses</a>
+            <a href="#certificates" class="mobile-link px-6 py-4 border-b border-gray-50 hover:bg-gray-50 transition">Certificates</a>
+            <a href="#faq" class="mobile-link px-6 py-4 border-b border-gray-50 hover:bg-gray-50 transition">Support</a>
+            <a href="#contact" class="mobile-link px-6 py-5 text-blue-600 font-bold bg-blue-50">Contact Us</a>
+        </div>
+    </nav>
+
+    <section id="home" class="pt-28 sm:pt-36 pb-20 container mx-auto px-4 sm:px-6 flex flex-col lg:flex-row items-center gap-10 lg:gap-12">
+        <div class="lg:w-1/2 text-center lg:text-left">
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-gray-900 leading-tight mb-6">
+                Master New Skills <br class="hidden sm:block"><span class="text-blue-600">Change Your Future.</span>
+            </h1>
+            <p class="text-base sm:text-lg text-gray-600 mb-8 max-w-lg mx-auto lg:mx-0">
+                Join our professional training programs. Clean, efficient, and industry-recognized learning paths.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4">
+                <a href="#courses" class="px-8 py-4 bg-blue-600 text-white font-bold rounded-xl shadow-lg hover:bg-blue-700 transition text-center">Explore Courses</a>
+                <a href="#contact" class="px-8 py-4 bg-white text-blue-600 font-bold rounded-xl shadow border border-blue-100 hover:bg-gray-50 transition text-center">Join Now</a>
+            </div>
+        </div>
+
+        <div class="lg:w-1/2 relative w-full overflow-hidden rounded-2xl sm:rounded-3xl shadow-2xl aspect-video bg-gray-200">
+            <div id="carousel" class="h-full">
+                <div class="carousel-item active h-full">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800" class="w-full h-full" alt="Team Learning">
+                </div>
+                <div class="carousel-item h-full">
+                    <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800" class="w-full h-full" alt="Student Work">
+                </div>
+                <div class="carousel-item h-full">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800" class="w-full h-full" alt="Online Meeting">
+                </div>
+            </div>
+            <button onclick="changeSlide(-1)" class="absolute left-2 sm:left-4 top-1/2 -translate-y-1/2 bg-white/90 p-2 sm:p-3 rounded-full shadow hover:bg-white transition"><i class="fa-solid fa-chevron-left"></i></button>
+            <button onclick="changeSlide(1)" class="absolute right-2 sm:right-4 top-1/2 -translate-y-1/2 bg-white/90 p-2 sm:p-3 rounded-full shadow hover:bg-white transition"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 max-w-5xl">
+            <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-12 text-center uppercase tracking-widest">About the Institute</h2>
+            <div class="grid md:grid-cols-2 gap-10 lg:gap-16 items-center">
+                <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=600" class="rounded-2xl shadow-lg w-full" alt="About">
+                <div class="space-y-6">
+                    <h3 class="text-2xl font-bold text-gray-800">Trusted Experts in Education</h3>
+                    <p class="text-gray-600 leading-relaxed text-sm sm:text-base">We provide high-quality training tailored for the modern workforce.</p>
+                    <ul class="space-y-4">
+                        <li class="flex items-start space-x-3 text-gray-700">
+                            <i class="fa-solid fa-circle-check text-green-500 mt-1"></i>
+                            <span class="text-sm sm:text-base font-medium">Industry-led curriculum</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="courses" class="py-20 bg-gray-50 border-t border-gray-100">
+        <div class="container mx-auto px-4 sm:px-6 max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-4 uppercase tracking-widest">Our Courses</h2>
+                <p class="text-gray-600 text-sm sm:text-base">Clicking these links takes students to the external LMS.</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden text-center">
+                    <div class="h-40 bg-blue-50 flex items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-16 h-16 text-blue-400 opacity-60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-xl font-bold mb-3">Full-Stack Web Dev</h3>
+                        <p class="text-gray-500 text-sm mb-6">Master HTML, CSS, JS, and backend technologies.</p>
+                        <a href="https://www.udemy.com" target="_blank" class="text-blue-600 font-bold hover:underline">Go to Portal</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certificates" class="py-24 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 max-w-6xl text-center">
+            <h2 class="text-2xl sm:text-3xl font-bold mb-12 uppercase tracking-widest text-gray-900">Certifications</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-6 rounded-2xl border border-gray-100 shadow-sm">
+                    <img src="https://placehold.co/600x400/f1f5f9/2563eb?text=Verified+Certificate" class="rounded-lg mb-6 shadow-sm mx-auto">
+                    <h4 class="font-bold text-lg mb-1">Professional Certification</h4>
+                    <p class="text-sm text-gray-400 mb-6 italic">ID: EP-2026-VER</p>
+                    <a href="#" class="block w-full py-3 bg-blue-600 text-white font-bold rounded-xl">Verify Link</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-blue-600 text-white">
+        <div class="container mx-auto px-4 sm:px-6 text-center">
+            <h2 class="text-2xl sm:text-3xl font-bold mb-16 uppercase tracking-widest">Why Choose Us?</h2>
+            <div class="flex flex-col sm:flex-row justify-center items-center space-y-12 sm:space-y-0 sm:space-x-24">
+                <div class="flex flex-col items-center">
+                    <div class="w-20 h-20 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center text-3xl shadow-xl mb-6">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+                    <h4 class="font-bold text-lg">Verified Certificates</h4>
+                    <p class="text-xs text-blue-100 mt-2">Validate your skills globally.</p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="w-20 h-20 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center text-3xl shadow-xl mb-6">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+                    <h4 class="font-bold text-lg">24/7 Support</h4>
+                    <p class="text-xs text-blue-100 mt-2">Dedicated student support.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="py-24 bg-gray-50">
+        <div class="container mx-auto px-4 sm:px-6 max-w-3xl">
+            <h2 class="text-2xl sm:text-3xl font-bold text-center mb-12">Support & FAQs</h2>
+            <div class="space-y-4">
+                <div class="border border-gray-200 rounded-xl bg-white overflow-hidden shadow-sm">
+                    <button onclick="toggleFaq(this)" class="w-full flex justify-between items-center p-6 text-left font-bold focus:outline-none hover:bg-gray-50 transition">
+                        <span>How can I access the course material?</span>
+                        <i class="fa-solid fa-plus text-blue-600 transition-transform"></i>
+                    </button>
+                    <div class="faq-content px-6 text-gray-600 text-sm">
+                        <p class="pb-6">All materials are hosted on our secure LMS platform.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 max-w-5xl">
+            <div class="flex flex-col md:flex-row rounded-3xl overflow-hidden shadow-2xl border border-gray-100">
+                <div class="md:w-5/12 bg-blue-600 text-white p-12 flex flex-col justify-between">
+                    <div>
+                        <h2 class="text-3xl font-bold mb-6">Get in Touch</h2>
+                        <p class="text-blue-100 text-sm mb-10 leading-relaxed">Send us a message and we'll respond shortly.</p>
+                        <div class="space-y-6 text-sm">
+                            <div class="flex items-center space-x-4"><i class="fa-solid fa-envelope text-blue-200"></i><span>divyamjha029@gmail.com</span></div>
+                            <div class="flex items-center space-x-4"><i class="fa-solid fa-location-dot text-blue-200"></i><span>Mumbai, India</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-7/12 p-12 bg-gray-50">
+                    <form action="https://formspree.io/f/xwvpqarg" method="POST" class="space-y-6">
+                        <div>
+                            <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Full Name</label>
+                            <input type="text" name="name" required class="w-full p-3.5 border border-gray-200 rounded-xl focus:outline-none focus:border-blue-600">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Email</label>
+                            <input type="email" name="email" required class="w-full p-3.5 border border-gray-200 rounded-xl focus:outline-none focus:border-blue-600">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Message</label>
+                            <textarea name="message" rows="4" required class="w-full p-3.5 border border-gray-200 rounded-xl focus:outline-none focus:border-blue-600 resize-none"></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-4 bg-blue-600 text-white font-bold rounded-xl shadow-lg hover:bg-blue-700 transition tracking-widest uppercase text-sm">Send Enquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="success-modal" class="hidden fixed inset-0 z-[60] flex items-center justify-center bg-black/50 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl p-8 max-w-sm w-full text-center shadow-2xl">
+            <div class="w-20 h-20 bg-green-100 text-green-600 rounded-full flex items-center justify-center text-4xl mx-auto mb-6"><i class="fa-solid fa-check"></i></div>
+            <h3 class="text-2xl font-bold mb-2 text-gray-900">Message Sent!</h3>
+            <p class="text-gray-600 mb-8 text-sm text-center">Thank you. We will get back to you shortly.</p>
+            <button onclick="closeModal()" class="w-full py-3 bg-blue-600 text-white font-bold rounded-xl">Back to Home</button>
+        </div>
+    </div>
+
+    <footer class="bg-gray-900 text-white/50 py-10 text-center text-sm px-4">
+        <p>© 2026 EduPro Institute. All rights reserved.</p>
+    </footer>
+
+    <a href="https://wa.me/917678219068" target="_blank" class="fixed bottom-8 right-8 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-2xl z-50 hover:scale-110 transition active:scale-95"><i class="fa-brands fa-whatsapp"></i></a>
+
+    <script src="script.js"></script>
+</body>
+</html>
